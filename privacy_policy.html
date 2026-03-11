@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy — Slingshot Stars</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --bg: #050510;
+      --bg2: #0d0d2b;
+      --card: #111130;
+      --cyan: #00e5ff;
+      --cyan2: #00b4d8;
+      --pink: #ff2d78;
+      --gold: #ffd700;
+      --text: #e0e0e0;
+      --muted: #6b7a99;
+      --border: #1a1a4e;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* Stars background */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        radial-gradient(1px 1px at 10% 15%, rgba(255,255,255,0.6) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 25% 40%, rgba(255,255,255,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 40% 10%, rgba(255,255,255,0.5) 0%, transparent 100%),
+        radial-gradient(2px 2px at 55% 60%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(1px 1px at 70% 25%, rgba(255,255,255,0.6) 0%, transparent 100%),
+        radial-gradient(1.5px 1.5px at 80% 75%, rgba(255,255,255,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 90% 45%, rgba(255,255,255,0.5) 0%, transparent 100%),
+        radial-gradient(1px 1px at 15% 80%, rgba(255,255,255,0.3) 0%, transparent 100%),
+        radial-gradient(2px 2px at 60% 90%, rgba(255,255,255,0.4) 0%, transparent 100%),
+        radial-gradient(1px 1px at 35% 65%, rgba(255,255,255,0.5) 0%, transparent 100%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* Nebula glow */
+    body::after {
+      content: '';
+      position: fixed;
+      top: -200px; left: -200px;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(0,229,255,0.04) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 60px 24px 80px;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .logo-icon {
+      font-size: 56px;
+      display: block;
+      margin-bottom: 16px;
+      filter: drop-shadow(0 0 20px rgba(0,229,255,0.5));
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .game-title {
+      font-family: 'Orbitron', monospace;
+      font-size: clamp(24px, 5vw, 36px);
+      font-weight: 900;
+      letter-spacing: 4px;
+      background: linear-gradient(135deg, #00e5ff, #00b4d8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+
+    .page-subtitle {
+      font-family: 'Orbitron', monospace;
+      font-size: 11px;
+      letter-spacing: 6px;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .divider {
+      width: 80px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+      margin: 24px auto;
+    }
+
+    .last-updated {
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 1px;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+      transition: border-color 0.3s ease;
+    }
+
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+      opacity: 0.5;
+    }
+
+    .card:hover {
+      border-color: rgba(0,229,255,0.3);
+    }
+
+    .card-icon {
+      font-size: 28px;
+      margin-bottom: 12px;
+      display: block;
+    }
+
+    h2 {
+      font-family: 'Orbitron', monospace;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      color: var(--cyan);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    p {
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 12px;
+      opacity: 0.85;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      margin: 12px 0;
+    }
+
+    ul li {
+      padding: 6px 0 6px 20px;
+      position: relative;
+      font-size: 15px;
+      opacity: 0.85;
+    }
+
+    ul li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--cyan);
+      font-size: 12px;
+    }
+
+    /* Highlight box */
+    .highlight {
+      background: rgba(0,229,255,0.05);
+      border: 1px solid rgba(0,229,255,0.2);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: var(--cyan);
+    }
+
+    /* Contact card special */
+    .contact-card {
+      border-color: rgba(255,215,0,0.2);
+      text-align: center;
+    }
+
+    .contact-card::before {
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    }
+
+    .contact-email {
+      font-family: 'Orbitron', monospace;
+      font-size: 14px;
+      color: var(--gold);
+      letter-spacing: 2px;
+      display: inline-block;
+      margin-top: 8px;
+      padding: 10px 20px;
+      border: 1px solid rgba(255,215,0,0.3);
+      border-radius: 30px;
+      background: rgba(255,215,0,0.05);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      margin-top: 60px;
+      padding-top: 40px;
+      border-top: 1px solid var(--border);
+    }
+
+    .studio-name {
+      font-family: 'Orbitron', monospace;
+      font-size: 12px;
+      letter-spacing: 3px;
+      color: var(--cyan);
+      margin-bottom: 8px;
+    }
+
+    .copyright {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .container { padding: 40px 16px 60px; }
+      .card { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <span class="logo-icon">🚀</span>
+      <div class="game-title">SLINGSHOT STARS</div>
+      <div class="page-subtitle">Privacy Policy</div>
+      <div class="divider"></div>
+      <div class="last-updated">Last updated: March 2026</div>
+    </header>
+
+    <!-- Intro -->
+    <div class="card">
+      <span class="card-icon">📋</span>
+      <h2>Overview</h2>
+      <p>This Privacy Policy describes how ReverbCreativeTR Studio ("we", "us", or "our") handles information in connection with the mobile game <strong>Slingshot Stars</strong> ("the Game").</p>
+      <p>By downloading or playing Slingshot Stars, you agree to the practices described in this policy. If you do not agree, please discontinue use of the Game.</p>
+    </div>
+
+    <!-- Data Collected -->
+    <div class="card">
+      <span class="card-icon">📊</span>
+      <h2>Information We Collect</h2>
+      <p>Slingshot Stars does <strong>not</strong> directly collect or store any personally identifiable information. However, the following third-party services integrated into the Game may collect data:</p>
+      <ul>
+        <li><strong>Google AdMob</strong> — Displays advertisements. May collect device identifiers, IP address, and usage data for ad personalization.</li>
+        <li><strong>Google Play Services</strong> — Manages in-app purchases and app distribution. Subject to Google's Privacy Policy.</li>
+        <li><strong>Google Play In-App Billing</strong> — Processes purchases. Payment information is handled entirely by Google.</li>
+      </ul>
+      <div class="highlight">
+        ℹ️ We do not have access to your payment details. All transactions are processed securely by Google Play.
+      </div>
+    </div>
+
+    <!-- Local Data -->
+    <div class="card">
+      <span class="card-icon">💾</span>
+      <h2>Local Data Storage</h2>
+      <p>The Game stores the following data <strong>locally on your device only</strong> using SharedPreferences:</p>
+      <ul>
+        <li>Game progress (high score, coins, unlocked items)</li>
+        <li>Settings preferences (sound, music, language)</li>
+        <li>Onboarding completion status</li>
+        <li>Purchase status (remove ads, VIP)</li>
+      </ul>
+      <p>This data never leaves your device and is not transmitted to our servers.</p>
+    </div>
+
+    <!-- Advertising -->
+    <div class="card">
+      <span class="card-icon">📢</span>
+      <h2>Advertising</h2>
+      <p>We use Google AdMob to display ads within the Game. AdMob may use cookies and device identifiers to serve personalized advertisements based on your interests.</p>
+      <p>You can opt out of personalized ads by adjusting your device settings:</p>
+      <ul>
+        <li>Android: Settings → Google → Ads → Opt out of Ads Personalization</li>
+      </ul>
+      <p>For more information, visit <strong>Google's Privacy Policy</strong> at policies.google.com/privacy</p>
+    </div>
+
+    <!-- In-App Purchases -->
+    <div class="card">
+      <span class="card-icon">🛒</span>
+      <h2>In-App Purchases</h2>
+      <p>Slingshot Stars offers optional in-app purchases (coins, remove ads, VIP). All purchases are processed through the Google Play Store. We do not collect or store any payment information.</p>
+      <p>Purchases are non-refundable except as required by applicable law or Google Play's refund policy.</p>
+    </div>
+
+    <!-- Children -->
+    <div class="card">
+      <span class="card-icon">👶</span>
+      <h2>Children's Privacy</h2>
+      <p>Slingshot Stars is not directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information, please contact us and we will take appropriate action.</p>
+    </div>
+
+    <!-- Third Party -->
+    <div class="card">
+      <span class="card-icon">🔗</span>
+      <h2>Third-Party Services</h2>
+      <p>The Game integrates the following third-party services, each governed by their own privacy policies:</p>
+      <ul>
+        <li>Google AdMob — policies.google.com/privacy</li>
+        <li>Google Play Services — policies.google.com/privacy</li>
+      </ul>
+    </div>
+
+    <!-- Changes -->
+    <div class="card">
+      <span class="card-icon">🔄</span>
+      <h2>Changes to This Policy</h2>
+      <p>We may update this Privacy Policy from time to time. Any changes will be reflected by updating the "Last updated" date at the top of this page. Continued use of the Game after changes constitutes acceptance of the updated policy.</p>
+    </div>
+
+    <!-- Contact -->
+    <div class="card contact-card">
+      <span class="card-icon">✉️</span>
+      <h2>Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please contact us:</p>
+      <div class="contact-email">reverb.creativetr@gmail.com</div>
+    </div>
+
+    <footer>
+      <div class="studio-name">REVERBCREATIVETR STUDIO</div>
+      <div class="copyright">© 2026 ReverbCreativeTR Studio. All rights reserved.<br/>Slingshot Stars</div>
+    </footer>
+
+  </div>
+</body>
+</html>
